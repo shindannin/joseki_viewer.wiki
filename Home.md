@@ -24,9 +24,9 @@
 * 左下の小さいテキスト欄で、タグを入力できます。（注：左下の大きいテキストフィールドは、動作はしますが、操作性が悪いので、いったん消す予定です）
 * 左上の「評価ソフトを開く」で、局面を評価します。評価は自動的に開始し、未評価の局面を順々に評価していきます。
 * もし評価ソフトの初期設定をしたい場合、「オプションを開くで」
-`name Skill_Level value 20`
-`name Slow_Mover value 100`
-`name Threads value 1`
+> name Skill_Level value 20
+> name Slow_Mover value 100
+> name Threads value 1
 
 # 開発環境
 お待ちください。
