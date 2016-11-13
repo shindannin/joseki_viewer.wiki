@@ -3,12 +3,12 @@
 ![](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
 
 ## ダウンロード
-[Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application.zip)
-[Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
+* [Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application.zip)
+* [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
 
 ## 動作環境
 * Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
-[DirectXエンドユーザー ランタイム](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35)
+* Windows 7の方は、[DirectXエンドユーザー ランタイム](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35) をインストールしてください。
 * Siv3Dを使用してるので、[Siv3Dの動作環境](https://github.com/Siv3D/Reference-JP/wiki/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83)に従います。
 * 評価ソフトは、各自ダウンロードしてください。
 
