@@ -1,4 +1,5 @@
 # アプリケーション
+![](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
 ## ダウンロード
 [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
 ## 動作環境
