@@ -1,4 +1,6 @@
 # アプリケーション
+**まだ開発中のバージョンです。合法手のチェック等、とても基本的な機能で抜けているので、ご注意ください！**
+
 ![](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
 ## ダウンロード
 [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
