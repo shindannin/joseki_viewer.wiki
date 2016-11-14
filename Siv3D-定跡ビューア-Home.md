@@ -7,6 +7,7 @@
 ![](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
 
 ## ダウンロード
+zip圧縮しているので、解凍してください。
 * [Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application.zip)
 * [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
 
@@ -38,6 +39,11 @@
 </pre>
  * 「オプションを開く」でそのテキストファイルを選択します。
  * その後「評価ソフトを開く」で評価ソフトを選択して起動します。
+
+# ライセンス
+* MITライセンスです。  https://ja.wikipedia.org/wiki/MIT_License
+* ライブラリ Siv3Dを使っています。 http://play-siv3d.hateblo.jp/
+* 絵素材のライセンスは、 pictures\ReadMe.txt をご覧ください。
 
 # 開発環境
 お待ちください。
