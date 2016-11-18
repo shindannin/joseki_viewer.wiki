@@ -1,4 +1,7 @@
-更新履歴 2016/11/14 作成
+更新履歴
+2016/11/14 作成
+2016/11/19 開発環境の項目を追加。ダウンロードファイル名の変更。
+
 
 # アプリケーション
 
@@ -8,8 +11,8 @@
 
 ## ダウンロード
 zip圧縮しているので、解凍してください。
-* [Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application.zip)
-* [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/application_x64.zip)
+* [Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer.zip)
+* [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer_x64.zip)
 
 ## 動作環境
 * Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
@@ -46,7 +49,12 @@ zip圧縮しているので、解凍してください。
 * 絵素材のライセンスは、 pictures\ReadMe.txt をご覧ください。
 
 # 開発環境
-お待ちください。
+* Visual Studio 2015 Update 3が必要です。
+* Siv3Dを使用してるので、Siv3Dをインストールしてください。[Siv3Dのダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+* [Siv3Dの動作環境](https://github.com/Siv3D/Reference-JP/wiki/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83)に従います。
+
+
+
 
 # 開発予定
 
