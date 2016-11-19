@@ -7,6 +7,7 @@
 * **（注意）**Siv3DのEngineフォルダは、GitHubに置けないので、手動でコピーする必要があります。
  * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)の「2. プロジェクトの作成」の通りに、任意の新規プロジェクトを作成します。その中にEngineというフォルダが見つかると思います。
  * それを以下のjyoseki_viewerの以下の場所にコピーしてください。
+ * ![](https://github.com/shindannin/joseki_viewer/siv3d_engine.png)
 * Visual Studio 2015でjoseki_viewer.slnを開きます。
 
 
