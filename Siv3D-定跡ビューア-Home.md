@@ -52,11 +52,9 @@ zip圧縮しているので、解凍してください。
 * Visual Studio 2015 Update 3が必要です。
 * Siv3D (August2016v2)を使用しています。[ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)から、Siv3Dをダウンロードして、インストールしてください。
 * [Siv3Dの動作環境](https://github.com/Siv3D/Reference-JP/wiki/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83)に従います。
-* githubからインストール
-1. asdf
-1. asdfa
-1. asdf
-
+* [定跡ビューアのGitHub](https://github.com/shindannin/joseki_viewer)から、ソースコードをダウンロードしてください。
+* Siv3DのEngineフォルダをコピーする必要があります。
+* Visual Studio 2015でjoseki_viewer.slnを開きます。
 
 
 # 開発予定
