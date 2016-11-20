@@ -49,3 +49,4 @@ zip圧縮しているので、解凍してください。
 * MITライセンスです。  https://ja.wikipedia.org/wiki/MIT_License
 * ライブラリ Siv3Dを使っています。 http://play-siv3d.hateblo.jp/
 * 絵素材のライセンスは、 pictures\ReadMe.txt をご覧ください。
+* 音素材のライセンスは、 sounds\ReadMe.txt をご覧ください。
