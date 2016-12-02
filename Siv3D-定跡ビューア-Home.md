@@ -14,8 +14,7 @@
 # アプリケーション
 **まだ開発中のバージョンです。基本的な機能が抜けているので、ご注意ください！**
 
-![](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
-<img src="https://github.com/shindannin/joseki_viewer/blob/master/introduction.png" width="48">
+<img src="https://github.com/shindannin/joseki_viewer/blob/master/introduction.png" width="75%">
 ## ダウンロード
 以下をクリックしてダウンロードしたのち、zipファイルを解凍してください。
 * [Version 0.02(2016/12/02) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer.zip)
