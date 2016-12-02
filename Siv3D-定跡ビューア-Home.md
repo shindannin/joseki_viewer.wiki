@@ -11,8 +11,8 @@
 
 ## ダウンロード
 zip圧縮しているので、解凍してください。
-* [Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer.zip)
-* [Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer_x64.zip)
+* [Version 0.02(2016/12/02) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer.zip)
+* [Version 0.02(2016/12/02) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/joseki_viewer_x64.zip)
 
 ## 動作環境
 * Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
