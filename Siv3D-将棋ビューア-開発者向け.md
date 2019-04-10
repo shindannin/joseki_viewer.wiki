@@ -3,7 +3,7 @@
 * Visual Studio 2015 Update 3が必要です。
 * Siv3D (August2016v2)を使用しています。[ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)から、Siv3Dをダウンロードして、インストールしてください。
 * [Siv3Dの動作環境](https://github.com/Siv3D/Reference-JP/wiki/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83)に従います。
-* [定跡ビューアのGitHub](https://github.com/shindannin/joseki_viewer)から、ソースコードをダウンロードしてください。
+* [Siv3D将棋ビューアのGitHub](https://github.com/shindannin/joseki_viewer)から、ソースコードをダウンロードしてください。
 * **（注意）**Siv3DのEngineフォルダは、手動でコピーする必要があります。
  * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)の「2. プロジェクトの作成」の通りに、joseki_viewerとは関係ない別の新規プロジェクトを作成します。その中にEngineというフォルダが見つかると思います。
  * それを以下のjyoseki_viewerの以下の場所にコピーしてください。
@@ -14,7 +14,7 @@
 # 開発予定
 
 ## 方針
-* 現在のところMac OS版・.NET版・web版 等に移植する予定はありません。ただし、2017年予定の、Siv3DのMac OS対応バージョンがでたら、移植すると思います。
+* 現在のところMac OS版・.NET版・web版 等に移植する予定はありません。
 * 棋譜管理ソフトは既にいろいろあるので、自作する意味はあまりないのですが、以下の理由で作りました。
  * 初手からの定跡の全体図を見やすくしたい
  * 自作であれば、カスタマイズしやすい。（そもそもは、本物の将棋盤を画像解析して、棋譜を入力できる用にする予定でした）
