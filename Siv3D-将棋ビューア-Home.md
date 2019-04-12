@@ -3,6 +3,7 @@
 * 2016/11/19 ダウンロードファイル名の変更。[開発者向けページ](https://github.com/shindannin/joseki_viewer/wiki/Siv3D-%E5%AE%9A%E8%B7%A1%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2-%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91)を追加。
 * 2016/12/02 Ver 0.02に更新。
 * 2019/04/07 Ver 0.04に更新。（評価値グラフ・盤面反転の追加）
+* 2019/04/12 Ver 0.05に更新。（詰み時のバグ修正・駒音の音量調整）
 # アプリケーション
 **まだ開発中のバージョンです。基本的な機能が抜けているので、ご注意ください！**
 
@@ -10,8 +11,8 @@
 
 ## ダウンロード
 以下をクリックしてダウンロードしたのち、zipファイルを解凍してください。
-* [Version 0.04(2019/04/07) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
-* [Version 0.04(2019/04/07) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
+* [Version 0.05(2019/04/12) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
+* [Version 0.05(2019/04/12) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
 
 ## 動作環境
 * Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
