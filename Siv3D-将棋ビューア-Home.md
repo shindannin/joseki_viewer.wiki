@@ -13,8 +13,8 @@
 
 ## ダウンロード
 以下をクリックしてダウンロードしたのち、zipファイルを解凍してください。
-* [Version 0.06(2019/04/20) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
-* [Version 0.06(2019/04/20) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
+* [Version 0.07(2020/03/15) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
+* [Version 0.07(2020/03/15) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
 
 ## 動作環境
 * Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
