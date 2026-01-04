@@ -6,6 +6,7 @@
 * 2019/04/12 Ver 0.05に更新。（詰み時のバグ修正・駒音の音量調整）
 * 2019/04/20 Ver 0.06に更新。（主に表示物や設定の追加）
 * 2020/03/15 Ver 0.07に更新。（フォルダ連続解析・UTFファイル対応・成りのバグ修正）
+* 2026/01/04 Ver 0.08に更新。（複数候補表示・最善手の続きの指し手表示・ランダム初期盤面に対応・150手以上のグラフ表示切替・思考時間いっぱいまで思考・一部kifファイルが読めなかった問題を修正）
 # アプリケーション
 **まだ開発中のバージョンです。基本的な機能が抜けているので、ご注意ください！**
 
@@ -13,11 +14,11 @@
 
 ## ダウンロード
 以下をクリックしてダウンロードしたのち、zipファイルを解凍してください。
-* [Version 0.07(2020/03/15) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
-* [Version 0.07(2020/03/15) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
+* [Version 0.08(2026/01/04) Windows 32ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer.zip)
+* [Version 0.08(2026/01/04) Windows 64ビット版](https://github.com/shindannin/joseki_viewer/raw/master/siv3d_shogi_viewer_x64.zip)
 
 ## 動作環境
-* Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10以降に対応しています。 
+* Windows専用で、Windows 7 SP1 / 8 / 8.1 / 10 / 11以降に対応しています。 
 * **Windows 7の方は、[DirectXエンドユーザー ランタイム](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35) をインストールしてください。**
 * Siv3Dを使用してるので、[Siv3Dの動作環境](https://github.com/Siv3D/Reference-JP/wiki/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83)に従います。
 * 評価ソフトは、各自ダウンロードしてください。動作確認は主に平岡 拓也氏の[Apery](http://hiraokatakuya.github.io/apery/)で行いました。
