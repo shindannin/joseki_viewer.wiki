@@ -9,7 +9,7 @@
 * 2026/01/04 Ver 0.08に更新。（複数候補表示・最善手の続きの指し手表示・ランダム初期盤面に対応・150手以上のグラフ表示切替・思考時間いっぱいまで思考・一部kifファイルが読めなかった問題を修正）
 # アプリケーション
 **まだ開発中のバージョンです。基本的な機能が抜けているので、ご注意ください！**
-<img width="1282" height="752" alt="image" src="https://github.com/user-attachments/assets/cc91c844-6128-4e92-8b4b-1c511c409383" />
+![画像](https://github.com/shindannin/joseki_viewer/blob/master/introduction.png)
 
 ## ダウンロード
 以下をクリックしてダウンロードしたのち、zipファイルを解凍してください。
